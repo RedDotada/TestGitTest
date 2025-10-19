@@ -18,6 +18,7 @@ public class SObject : IMovableObject
         Anchored = !Anchored;
     }
 }
+// zetka
 
 
 public class SceneObject : MonoBehaviour
