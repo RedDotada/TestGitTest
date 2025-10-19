@@ -22,6 +22,7 @@ public class SObject : IMovableObject
 
 public class SceneObject : MonoBehaviour
 {
+    // Cube
     SObject sObject;
     private void Start(){
         sObject = new SObject(this.gameObject);
